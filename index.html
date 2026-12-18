@@ -1451,6 +1451,202 @@
       border-top: 1px solid var(--border-hairline);
       padding-top: 0.65rem;
     }
+    .envelope-card.time-locked {
+      border-style: solid;
+      border-color: var(--border-strong);
+      background: var(--bg-paper);
+    }
+
+    .seal-mark.time-locked-seal {
+      border-color: var(--accent-terracotta);
+      color: var(--accent-terracotta);
+      background: var(--accent-terracotta-soft);
+    }
+
+    .envelope-status-label.time-locked-label {
+      border-color: var(--accent-terracotta);
+      color: var(--accent-terracotta);
+      background: var(--accent-terracotta-soft);
+    }
+
+    .envelope-timelock-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0.42rem 0.6rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      font-size: 0.72rem;
+    }
+
+    .envelope-timelock-countdown {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.74rem;
+      color: var(--ink-primary);
+      letter-spacing: 0.04em;
+      direction: ltr;
+    }
+
+    .envelope-author-preview-tag {
+      font-size: 0.66rem;
+      padding: 0.08rem 0.42rem;
+      border: 1px solid var(--accent-olive);
+      color: var(--accent-olive);
+      background: var(--accent-olive-soft);
+    }
+
+    .envelope-timelock-box {
+      display: flex;
+      flex-direction: column;
+      gap: 0.32rem;
+      padding: 0.5rem 0.65rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      font-size: 0.72rem;
+    }
+
+    .envelope-timelock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .envelope-timelock-dual {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.68rem;
+      color: var(--ink-secondary);
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 0.28rem;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .timelock-composer-box,
+    .letter-photo-composer-box {
+      padding: 0.85rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-paper);
+      margin-bottom: 1rem;
+    }
+
+    .timelock-toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .cal-mode-switch {
+      display: inline-flex;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      margin-top: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .cal-mode-btn {
+      padding: 0.34rem 0.85rem;
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .cal-mode-btn + .cal-mode-btn {
+      border-right: 1px solid var(--border-hairline);
+    }
+
+    .cal-mode-btn.active {
+      background: var(--ink-primary);
+      color: var(--bg-surface);
+    }
+
+    .jalali-picker-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .jalali-time-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+    }
+
+    .timelock-dual-preview {
+      margin-top: 0.65rem;
+      padding: 0.45rem 0.65rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.76rem;
+      color: var(--ink-primary);
+      direction: ltr;
+      text-align: center;
+    }
+
+    .letter-photo-preview-box {
+      margin-top: 0.65rem;
+      padding: 0.5rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+    }
+
+    .letter-photo-preview-box img {
+      display: block;
+      width: 100%;
+      max-height: 190px;
+      object-fit: cover;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .read-letter-photo-wrap {
+      margin: 0.9rem 0 0.25rem;
+      padding: 0.45rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-paper);
+    }
+
+    .read-letter-photo-wrap img {
+      display: block;
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .read-letter-photo-caption {
+      margin-top: 0.45rem;
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .read-letter-timelock-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      margin-top: 0.75rem;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-paper);
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+    }
 
     /* Mystery 3-digit code modal */
     .code3-inputs {
@@ -4224,6 +4420,73 @@
           <label class="field-label" for="letter-body-input">متن نامه</label>
           <textarea class="textarea" id="letter-body-input" style="min-height:160px;" required placeholder="هر چی تو دلت هست رو اینجا بنویس..."></textarea>
         </div>
+        <div class="timelock-composer-box">
+          <div class="timelock-toggle-row">
+            <div>
+              <div style="font-size:0.84rem; font-weight:600;">فعال‌سازی قفل زمانی</div>
+              <div class="helper-text">تا رسیدنِ تاریخ و ساعت مشخص‌شده، پاکت برای گیرنده باز نمی‌شه.</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="letter-timelock-toggle" />
+              <span class="switch-track"></span>
+            </label>
+          </div>
+          <div id="letter-timelock-fields" class="hidden">
+            <div class="cal-mode-switch" role="tablist" aria-label="انتخاب نوع تقویم">
+              <button type="button" class="cal-mode-btn active" data-cal-mode="jalali">شمسی</button>
+              <button type="button" class="cal-mode-btn" data-cal-mode="gregorian">میلادی</button>
+            </div>
+            <div id="letter-timelock-jalali-panel">
+              <div class="jalali-picker-grid">
+                <div>
+                  <label class="field-label" for="tl-jy">سال</label>
+                  <select class="select mono" id="tl-jy"></select>
+                </div>
+                <div>
+                  <label class="field-label" for="tl-jm">ماه</label>
+                  <select class="select" id="tl-jm"></select>
+                </div>
+                <div>
+                  <label class="field-label" for="tl-jd">روز</label>
+                  <select class="select mono" id="tl-jd"></select>
+                </div>
+              </div>
+              <div class="jalali-time-grid">
+                <div>
+                  <label class="field-label" for="tl-jh">ساعت</label>
+                  <select class="select mono" id="tl-jh"></select>
+                </div>
+                <div>
+                  <label class="field-label" for="tl-jmin">دقیقه</label>
+                  <select class="select mono" id="tl-jmin"></select>
+                </div>
+              </div>
+            </div>
+            <div id="letter-timelock-greg-panel" class="hidden">
+              <label class="field-label" for="letter-unlock-at-input">تاریخ و ساعت (میلادی)</label>
+              <input type="datetime-local" class="input mono" id="letter-unlock-at-input" />
+            </div>
+            <div class="timelock-dual-preview" id="letter-timelock-dual-preview">—</div>
+          </div>
+        </div>
+
+        <div class="letter-photo-composer-box">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:0.75rem;">
+            <div>
+              <div style="font-size:0.84rem; font-weight:600;">پیوست عکس به نامه (اختیاری)</div>
+              <div class="helper-text">عکس به صورت خودکار سبک‌سازی می‌شه و کنار متن نامه ذخیره می‌مونه.</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.4rem;">
+              <label class="btn btn-sm" for="letter-photo-input" style="cursor:pointer;">انتخاب عکس</label>
+              <button type="button" class="btn btn-ghost btn-sm hidden" id="letter-photo-remove-btn">حذف</button>
+            </div>
+            <input type="file" id="letter-photo-input" accept="image/*" class="hidden" />
+          </div>
+          <div id="letter-photo-preview-box" class="letter-photo-preview-box hidden">
+            <img id="letter-photo-preview-img" alt="پیش‌نمایش عکس پیوست نامه" />
+            <input type="text" class="input" id="letter-photo-caption-input" style="margin-top:0.5rem;" placeholder="کپشن کوتاه زیر عکس (اختیاری)..." />
+          </div>
+        </div>
         <div class="inline-actions">
           <button type="submit" class="btn btn-terracotta">مهر کن و بذار تو کشو</button>
           <button type="button" class="btn btn-ghost" data-close-modal="compose-letter-modal">بی‌خیال</button>
@@ -4244,7 +4507,12 @@
         </div>
         <button type="button" class="btn btn-ghost btn-sm" data-close-modal="read-letter-modal">بستن</button>
       </div>
+      <div id="read-letter-timelock-bar" class="read-letter-timelock-bar hidden"></div>
       <div class="letter-body" id="read-letter-body"></div>
+      <figure id="read-letter-photo-wrap" class="read-letter-photo-wrap hidden">
+        <img id="read-letter-photo-img" alt="عکس پیوست نامه" />
+        <figcaption id="read-letter-photo-caption" class="read-letter-photo-caption hidden"></figcaption>
+      </figure>
       <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; font-size:0.8rem; color:var(--ink-secondary);">
         <div>
           <span id="read-letter-signature"></span>
@@ -4912,7 +5180,14 @@
             answers: (raw.nightly && raw.nightly.answers && typeof raw.nightly.answers === 'object') ? raw.nightly.answers : {}
           },
           archive: Array.isArray(raw.archive) ? raw.archive : def.archive,
-          letters: Array.isArray(raw.letters) ? raw.letters : def.letters,
+          letters: Array.isArray(raw.letters) ? raw.letters.map(function (l) {
+            if (!l || typeof l !== 'object') return l;
+            return Object.assign({}, l, {
+              unlockAt: l.unlockAt || null,
+              image: l.image || null,
+              imageCaption: l.imageCaption || ''
+            });
+          }) : def.letters,
           scratch: Object.assign({}, def.scratch, raw.scratch),
           cassette: {
             tracks: (raw.cassette && Array.isArray(raw.cassette.tracks)) ? raw.cassette.tracks : def.cassette.tracks
@@ -4948,6 +5223,8 @@
       let fbDb = null;
       let fbStateRef = null;
       let fbConnected = false;
+      let serverTimeOffsetMs = 0;
+      let timeLockTickerId = null;
       let isRemoteApplying = false;
       let fbSettings = { firebaseConfig: null, roomId: 'artin-sana-home' };
 
@@ -5118,7 +5395,13 @@
           fbSettings = { firebaseConfig: configObj, roomId: cleanRoom };
           safeSetStorage(FB_SETTINGS_KEY, JSON.stringify(fbSettings));
 
-          fbStateRef = fbDb.ref('rooms/' + fbSettings.roomId + '/state');
+          try {
+            fbDb.ref('.info/serverTimeOffset').on('value', function (s) {
+              const off = s.val();
+              serverTimeOffsetMs = (typeof off === 'number' && isFinite(off)) ? off : 0;
+            });
+          } catch (e) {}
+                    fbStateRef = fbDb.ref('rooms/' + fbSettings.roomId + '/state');
           fbStateRef.on('value', function (snapshot) {
             const val = snapshot.val();
             if (!val) {
@@ -5319,6 +5602,14 @@
                     '<p class="helper-text" id="admin-mystery-status-text" style="margin-bottom:0.75rem;"></p>' +
                     '<button type="button" class="btn btn-sm" id="reset-mystery-btn">ریست کردن وضعیت معما</button>' +
                   '</div>' +
+                  '<div style="padding:1rem; background:var(--bg-paper); border:1px solid var(--border-hairline); margin-top:1rem;">' +
+                    '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.45rem;">' +
+                      '<span style="font-size:0.86rem; font-weight:600;">نامه‌های تایمی (تست و مدیریت)</span>' +
+                      '<span class="mono" style="font-size:0.76rem; color:var(--ink-secondary);">TIME-LOCK</span>' +
+                    '</div>' +
+                    '<p class="helper-text" id="admin-timelock-status-text" style="margin-bottom:0.75rem;"></p>' +
+                    '<button type="button" class="btn btn-sm" id="unlock-all-timelocks-btn">برداشتن فوری قفل همه‌ی نامه‌های تایمی</button>' +
+                  '</div>' +
                 '</div>' +
 
                 '<div id="drawer-tab-export" class="hidden">' +
@@ -5361,6 +5652,13 @@
           mStatus.textContent = state.mysteryLetter.unlocked
             ? 'وضعیت: باز شده در ' + formatShortDate(state.mysteryLetter.unlockedAt) + ' ساعت ' + formatTimeMono(state.mysteryLetter.unlockedAt)
             : 'وضعیت: هنوز قفل است (در انتظار حل معما).';
+        }
+        const tlStatus = document.getElementById('admin-timelock-status-text');
+        if (tlStatus) {
+          const lockedCount = state.letters.filter(isLetterTimeLocked).length;
+          tlStatus.textContent = lockedCount > 0
+            ? 'در حال حاضر ' + lockedCount + ' پاکت با قفل زمانیِ فعال در انتظار موعد است.'
+            : 'در حال حاضر هیچ پاکت قفل‌شده‌ای وجود نداره.';
         }
         updateSyncIndicator(fbConnected);
       }
@@ -5744,8 +6042,339 @@
       }
 
       /* ============================================================
-         TAB 3: LETTERS, MYSTERY ENVELOPE & SCRATCH CARD
+         TAB 3: LETTERS, TIME-LOCK (JALALI/GREGORIAN), PHOTO & SCRATCH
          ============================================================ */
+      const JALALI_MONTH_NAMES = [
+        'فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور',
+        'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'
+      ];
+      let letterCalMode = 'jalali';
+      let pendingLetterImageDataUrl = null;
+
+      function toPersianDigits(val) {
+        const map = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+        return String(val).replace(/\d/g, function (d) { return map[Number(d)]; });
+      }
+
+      function jDiv(a, b) { return ~~(a / b); }
+      function jMod(a, b) { return a - ~~(a / b) * b; }
+
+      function jalCal(jy) {
+        const breaks = [-61, 9, 38, 199, 426, 686, 756, 818, 1111, 1181, 1210, 1635, 2060, 2097, 2192, 2262, 2324, 2394, 2456, 3178];
+        const gy = jy + 621;
+        let leapJ = -14;
+        let jp = breaks[0];
+        let jump = 0;
+        for (let i = 1; i < breaks.length; i += 1) {
+          const jm = breaks[i];
+          jump = jm - jp;
+          if (jy < jm) break;
+          leapJ = leapJ + jDiv(jump, 33) * 8 + jDiv(jMod(jump, 33), 4);
+          jp = jm;
+        }
+        let n = jy - jp;
+        leapJ = leapJ + jDiv(n, 33) * 8 + jDiv(jMod(n, 33) + 3, 4);
+        if (jMod(jump, 33) === 4 && jump - n === 4) leapJ += 1;
+        const leapG = jDiv(gy, 4) - jDiv((jDiv(gy, 100) + 1) * 3, 4) - 150;
+        const march = 20 + leapJ - leapG;
+        if (jump - n < 6) n = n - jump + jDiv(jump + 4, 33) * 33;
+        let leap = jMod(jMod(n + 1, 33) - 1, 4);
+        if (leap === -1) leap = 4;
+        return { leap: leap, gy: gy, march: march };
+      }
+
+      function isJalaliLeap(jy) {
+        return jalCal(jy).leap === 0;
+      }
+
+      function jalaliMonthLength(jy, jm) {
+        if (jm <= 6) return 31;
+        if (jm <= 11) return 30;
+        return isJalaliLeap(jy) ? 30 : 29;
+      }
+
+      function g2d(gy, gm, gd) {
+        let d = jDiv((gy + jDiv(gm - 8, 6) + 100100) * 1461, 4)
+          + jDiv(153 * jMod(gm + 9, 12) + 2, 5)
+          + gd - 34840408;
+        d = d - jDiv(jDiv(gy + 100100 + jDiv(gm - 8, 6), 100) * 3, 4) + 752;
+        return d;
+      }
+
+      function d2g(jdn) {
+        let j = 4 * jdn + 139361631;
+        j = j + jDiv(jDiv(4 * jdn + 183187720, 146097) * 3, 4) * 4 - 3908;
+        const i = jDiv(jMod(j, 1461), 4) * 5 + 308;
+        const gd = jDiv(jMod(i, 153), 5) + 1;
+        const gm = jMod(jDiv(i, 153), 12) + 1;
+        const gy = jDiv(j, 1461) - 100100 + jDiv(8 - gm, 6);
+        return { gy: gy, gm: gm, gd: gd };
+      }
+
+      function j2d(jy, jm, jd) {
+        const r = jalCal(jy);
+        return g2d(r.gy, 3, r.march) + (jm - 1) * 31 - jDiv(jm, 7) * (jm - 7) + jd - 1;
+      }
+
+      function d2j(jdn) {
+        const gy = d2g(jdn).gy;
+        let jy = gy - 621;
+        const r = jalCal(jy);
+        const jdn1f = g2d(gy, 3, r.march);
+        let k = jdn - jdn1f;
+        let jm, jd;
+        if (k >= 0) {
+          if (k <= 185) {
+            jm = 1 + jDiv(k, 31);
+            jd = jMod(k, 31) + 1;
+            return { jy: jy, jm: jm, jd: jd };
+          }
+          k -= 186;
+        } else {
+          jy -= 1;
+          k += 179;
+          if (r.leap === 1) k += 1;
+        }
+        jm = 7 + jDiv(k, 30);
+        jd = jMod(k, 30) + 1;
+        return { jy: jy, jm: jm, jd: jd };
+      }
+
+      function jalaliToGregorian(jy, jm, jd) {
+        return d2g(j2d(jy, jm, jd));
+      }
+
+      function gregorianToJalali(gy, gm, gd) {
+        return d2j(g2d(gy, gm, gd));
+      }
+
+      function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+      function formatDualDateTime(isoOrDate) {
+        const d = isoOrDate instanceof Date ? isoOrDate : new Date(isoOrDate);
+        if (isNaN(d.getTime())) return '—';
+        const j = gregorianToJalali(d.getFullYear(), d.getMonth() + 1, d.getDate());
+        const jStr = toPersianDigits(j.jy + '/' + pad2(j.jm) + '/' + pad2(j.jd));
+        const tStr = pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+        const gStr = d.getFullYear() + '/' + pad2(d.getMonth() + 1) + '/' + pad2(d.getDate());
+        return jStr + ' · ' + tStr + ' — ' + gStr;
+      }
+
+      function toDateTimeLocalValue(d) {
+        if (!(d instanceof Date) || isNaN(d.getTime())) return '';
+        return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + 'T' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+      }
+
+      function getTrustedNow() {
+        return Date.now() + (typeof serverTimeOffsetMs === 'number' ? serverTimeOffsetMs : 0);
+      }
+
+      function isLetterTimeLocked(env) {
+        if (!env || !env.unlockAt) return false;
+        const ts = Date.parse(env.unlockAt);
+        if (isNaN(ts)) return false;
+        return getTrustedNow() < ts;
+      }
+
+      function formatTimeLockRemaining(unlockAtIso) {
+        const ts = Date.parse(unlockAtIso);
+        if (isNaN(ts)) return '00d · 00h · 00m · 00s';
+        const diffSec = Math.max(0, Math.floor((ts - getTrustedNow()) / 1000));
+        const d = Math.floor(diffSec / 86400);
+        const h = Math.floor((diffSec % 86400) / 3600);
+        const m = Math.floor((diffSec % 3600) / 60);
+        const s = diffSec % 60;
+        return pad2(d) + 'd · ' + pad2(h) + 'h · ' + pad2(m) + 'm · ' + pad2(s) + 's';
+      }
+
+      function renderReadLetterModalContent(env) {
+        if (!env) return;
+        const locked = isLetterTimeLocked(env);
+        document.getElementById('read-letter-date').textContent = formatShortDate(env.createdAt) + (env.editedAt ? ' · ویرایش‌شده' : '');
+        document.getElementById('read-letter-title').textContent = env.title;
+        document.getElementById('read-letter-body').textContent = env.body;
+        document.getElementById('read-letter-signature').textContent = 'از طرف ' + (PEOPLE[env.from] ? PEOPLE[env.from].name : '—');
+        document.getElementById('read-letter-recipient').textContent = 'برای ' + (env.to === 'both' ? 'هر دو' : (PEOPLE[env.to] ? PEOPLE[env.to].name : '—'));
+
+        const tlBar = document.getElementById('read-letter-timelock-bar');
+        if (tlBar) {
+          if (locked) {
+            tlBar.innerHTML =
+              '<span>قفل زمانی فعال تا <strong class="mono" style="direction:ltr; display:inline-block;">' + escapeHTML(formatDualDateTime(env.unlockAt)) + '</strong></span>' +
+              '<span class="envelope-timelock-countdown" data-timelock-countdown="' + escapeHTML(env.unlockAt) + '">' + escapeHTML(formatTimeLockRemaining(env.unlockAt)) + '</span>';
+            tlBar.classList.remove('hidden');
+          } else {
+            tlBar.innerHTML = '';
+            tlBar.classList.add('hidden');
+          }
+        }
+
+        const photoWrap = document.getElementById('read-letter-photo-wrap');
+        const photoImg = document.getElementById('read-letter-photo-img');
+        const photoCap = document.getElementById('read-letter-photo-caption');
+        if (photoWrap && photoImg && photoCap) {
+          if (env.image) {
+            photoImg.src = env.image;
+            photoWrap.classList.remove('hidden');
+            if (env.imageCaption && env.imageCaption.trim()) {
+              photoCap.textContent = env.imageCaption.trim();
+              photoCap.classList.remove('hidden');
+            } else {
+              photoCap.textContent = '';
+              photoCap.classList.add('hidden');
+            }
+          } else {
+            photoImg.removeAttribute('src');
+            photoCap.textContent = '';
+            photoCap.classList.add('hidden');
+            photoWrap.classList.add('hidden');
+          }
+        }
+
+        renderReadLetterReactions();
+        updateLetterActions(env);
+      }
+
+      function tickTimeLockedEnvelopes() {
+        if (!currentPerson) return;
+        const nodes = document.querySelectorAll('[data-timelock-countdown]');
+        if (!nodes.length) return;
+        let shouldRerender = false;
+        const now = getTrustedNow();
+        nodes.forEach(function (el) {
+          const iso = el.getAttribute('data-timelock-countdown');
+          const ts = Date.parse(iso);
+          if (isNaN(ts) || now >= ts) {
+            shouldRerender = true;
+          } else {
+            el.textContent = formatTimeLockRemaining(iso);
+          }
+        });
+        if (shouldRerender) {
+          renderLettersTab();
+          if (openLetterId) {
+            const env = state.letters.find(function (l) { return l.id === openLetterId; });
+            if (env) renderReadLetterModalContent(env);
+          }
+          if (currentPerson === 'artin') syncAdminDrawerInputs();
+        }
+      }
+
+      function populateJalaliDayOptions(jy, jm, keepDay) {
+        const dayEl = document.getElementById('tl-jd');
+        if (!dayEl) return;
+        const maxD = jalaliMonthLength(jy, jm);
+        let htmlOpts = '';
+        for (let d = 1; d <= maxD; d += 1) {
+          htmlOpts += '<option value="' + d + '">' + toPersianDigits(pad2(d)) + '</option>';
+        }
+        dayEl.innerHTML = htmlOpts;
+        dayEl.value = String(Math.min(keepDay || 1, maxD));
+      }
+
+      function initLetterJalaliPickers() {
+        const jyEl = document.getElementById('tl-jy');
+        const jmEl = document.getElementById('tl-jm');
+        const jhEl = document.getElementById('tl-jh');
+        const jminEl = document.getElementById('tl-jmin');
+        if (!jyEl || jyEl.options.length > 0) return;
+        const nowJ = gregorianToJalali(new Date().getFullYear(), new Date().getMonth() + 1, new Date().getDate());
+        let yOpts = '';
+        for (let y = nowJ.jy; y <= nowJ.jy + 10; y += 1) {
+          yOpts += '<option value="' + y + '">' + toPersianDigits(y) + '</option>';
+        }
+        jyEl.innerHTML = yOpts;
+
+        let mOpts = '';
+        for (let m = 1; m <= 12; m += 1) {
+          mOpts += '<option value="' + m + '">' + toPersianDigits(pad2(m)) + ' · ' + JALALI_MONTH_NAMES[m - 1] + '</option>';
+        }
+        jmEl.innerHTML = mOpts;
+
+        let hOpts = '';
+        for (let h = 0; h < 24; h += 1) {
+          hOpts += '<option value="' + h + '">' + pad2(h) + '</option>';
+        }
+        jhEl.innerHTML = hOpts;
+
+        let minOpts = '';
+        for (let mn = 0; mn < 60; mn += 1) {
+          minOpts += '<option value="' + mn + '">' + pad2(mn) + '</option>';
+        }
+        jminEl.innerHTML = minOpts;
+      }
+
+      function setLetterTimeLockFromDate(d) {
+        initLetterJalaliPickers();
+        const j = gregorianToJalali(d.getFullYear(), d.getMonth() + 1, d.getDate());
+        const jyEl = document.getElementById('tl-jy');
+        const jmEl = document.getElementById('tl-jm');
+        const jhEl = document.getElementById('tl-jh');
+        const jminEl = document.getElementById('tl-jmin');
+        const gEl = document.getElementById('letter-unlock-at-input');
+        if (jyEl) {
+          if (!Array.prototype.some.call(jyEl.options, function (o) { return Number(o.value) === j.jy; })) {
+            const opt = document.createElement('option');
+            opt.value = String(j.jy);
+            opt.textContent = toPersianDigits(j.jy);
+            jyEl.insertBefore(opt, jyEl.firstChild);
+          }
+          jyEl.value = String(j.jy);
+        }
+        if (jmEl) jmEl.value = String(j.jm);
+        populateJalaliDayOptions(j.jy, j.jm, j.jd);
+        if (jhEl) jhEl.value = String(d.getHours());
+        if (jminEl) jminEl.value = String(d.getMinutes());
+        if (gEl) gEl.value = toDateTimeLocalValue(d);
+        updateLetterTimeLockPreview();
+      }
+
+      function getSelectedLetterUnlockDate() {
+        if (letterCalMode === 'gregorian') {
+          const gEl = document.getElementById('letter-unlock-at-input');
+          const raw = gEl ? gEl.value.trim() : '';
+          if (!raw) return null;
+          const d = new Date(raw);
+          return isNaN(d.getTime()) ? null : d;
+        }
+        const jy = Number(document.getElementById('tl-jy').value);
+        const jm = Number(document.getElementById('tl-jm').value);
+        const jd = Number(document.getElementById('tl-jd').value);
+        const jh = Number(document.getElementById('tl-jh').value);
+        const jmin = Number(document.getElementById('tl-jmin').value);
+        if (!jy || !jm || !jd) return null;
+        const g = jalaliToGregorian(jy, jm, jd);
+        return new Date(g.gy, g.gm - 1, g.gd, jh || 0, jmin || 0, 0, 0);
+      }
+
+      function updateLetterTimeLockPreview() {
+        const preview = document.getElementById('letter-timelock-dual-preview');
+        if (!preview) return;
+        const d = getSelectedLetterUnlockDate();
+        if (!d) {
+          preview.textContent = '—';
+          return;
+        }
+        preview.textContent = formatDualDateTime(d);
+        if (letterCalMode === 'jalali') {
+          const gEl = document.getElementById('letter-unlock-at-input');
+          if (gEl) gEl.value = toDateTimeLocalValue(d);
+        } else {
+          const j = gregorianToJalali(d.getFullYear(), d.getMonth() + 1, d.getDate());
+          const jyEl = document.getElementById('tl-jy');
+          const jmEl = document.getElementById('tl-jm');
+          const jhEl = document.getElementById('tl-jh');
+          const jminEl = document.getElementById('tl-jmin');
+          if (jyEl && Array.prototype.some.call(jyEl.options, function (o) { return Number(o.value) === j.jy; })) {
+            jyEl.value = String(j.jy);
+          }
+          if (jmEl) jmEl.value = String(j.jm);
+          populateJalaliDayOptions(j.jy, j.jm, j.jd);
+          if (jhEl) jhEl.value = String(d.getHours());
+          if (jminEl) jminEl.value = String(d.getMinutes());
+        }
+      }
+
       function renderLettersTab() {
         const other = PEOPLE[PEOPLE[currentPerson].other];
         document.getElementById('scratch-edit-label').textContent = 'یه سورپرایز تازه برای ' + other.name + ' قایم کن';
@@ -5774,19 +6403,33 @@
         const regularHtml = state.letters.map(function (env) {
           const fromName = PEOPLE[env.from] ? PEOPLE[env.from].name : '—';
           const toName = env.to === 'both' ? 'هر دو' : (PEOPLE[env.to] ? PEOPLE[env.to].name : '—');
-          const statusLabel = env.opened ? 'باز شده' : 'مهرشده';
+          const locked = isLetterTimeLocked(env);
+          const isAuthor = env.from === currentPerson;
+          const statusLabel = locked ? 'قفل زمانی' : (env.opened ? 'باز شده' : 'مهرشده');
+          const sealClass = locked ? 'time-locked-seal' : (env.opened ? 'opened' : '');
+          const sealIcon = locked
+            ? '<svg class="icon" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'
+            : '<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/></svg>';
+          const countdownBlock = locked
+            ? '<div class="envelope-timelock-box">' +
+                '<div class="envelope-timelock-top">' +
+                  '<span class="envelope-timelock-countdown" data-timelock-countdown="' + escapeHTML(env.unlockAt) + '">' + escapeHTML(formatTimeLockRemaining(env.unlockAt)) + '</span>' +
+                  (isAuthor ? '<span class="envelope-author-preview-tag">پیش‌نمایش نویسنده</span>' : '<span class="helper-text" style="font-size:0.68rem;">تا باز شدن</span>') +
+                '</div>' +
+                '<div class="envelope-timelock-dual">' + escapeHTML(formatDualDateTime(env.unlockAt)) + '</div>' +
+              '</div>'
+            : '';
           return (
-            '<button type="button" class="envelope-card" data-open-letter="' + escapeHTML(env.id) + '">' +
-              '<svg class="envelope-flap-svg" viewBox="0 0 300 54" preserveAspectRatio="none" fill="none" stroke="#DFD9CE" stroke-width="1.2">' +
+            '<button type="button" class="envelope-card ' + (locked ? 'time-locked' : '') + '" data-open-letter="' + escapeHTML(env.id) + '">' +
+              '<svg class="envelope-flap-svg" viewBox="0 0 300 54" preserveAspectRatio="none" fill="none" stroke="' + (locked ? '#C9C1B3' : '#DFD9CE') + '" stroke-width="1.2">' +
                 '<polyline points="0,0 150,48 300,0"/>' +
               '</svg>' +
               '<div class="envelope-seal-row">' +
-                '<div class="seal-mark ' + (env.opened ? 'opened' : '') + '">' +
-                  '<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/></svg>' +
-                '</div>' +
-                '<span class="envelope-status-label">' + statusLabel + '</span>' +
+                '<div class="seal-mark ' + sealClass + '">' + sealIcon + '</div>' +
+                '<span class="envelope-status-label ' + (locked ? 'time-locked-label' : '') + '">' + statusLabel + '</span>' +
               '</div>' +
               '<div class="envelope-title">' + escapeHTML(env.title) + '</div>' +
+              countdownBlock +
               '<div class="envelope-meta">' +
                 '<span>از ' + escapeHTML(fromName) + ' برای ' + escapeHTML(toName) + '</span>' +
                 '<span>' + escapeHTML(formatShortDate(env.createdAt)) + '</span>' +
@@ -6651,12 +7294,13 @@
       /* ============================================================
          POLAROID COMPRESSION (800px max width, 0.7 JPEG)
          ============================================================ */
-      function compressImageFile(file, callback) {
+      function compressImageFile(file, callback, opts) {
+        const maxW = (opts && opts.maxW) || 800;
+        const initQ = (opts && opts.quality) || 0.7;
         const reader = new FileReader();
         reader.onload = function (ev) {
           const img = new Image();
           img.onload = function () {
-            const maxW = 720;
             let w = img.width;
             let h = img.height;
             if (w > maxW) {
@@ -6669,8 +7313,8 @@
             const cx = canvas.getContext('2d');
             cx.fillStyle = '#fff'; cx.fillRect(0, 0, w, h);
             cx.drawImage(img, 0, 0, w, h);
-            let q = 0.72, out = canvas.toDataURL('image/jpeg', q);
-            while (out.length > 150000 && q > 0.4) { q -= 0.08; out = canvas.toDataURL('image/jpeg', q); }
+            let q = initQ, out = canvas.toDataURL('image/jpeg', q);
+            while (out.length > 180000 && q > 0.42) { q -= 0.07; out = canvas.toDataURL('image/jpeg', q); }
             callback(out);
           };
           img.src = ev.target.result;
@@ -6827,6 +7471,24 @@
             render();
             syncAdminDrawerInputs();
             showToast('وضعیت معما ریست شد.');
+            return;
+          }
+          if (e.target.closest('#unlock-all-timelocks-btn')) {
+            let count = 0;
+            state.letters.forEach(function (l) {
+              if (isLetterTimeLocked(l)) {
+                l.unlockAt = null;
+                count += 1;
+              }
+            });
+            if (count === 0) {
+              showToast('هیچ پاکت قفل‌شده‌ای برای باز کردن نیست.');
+              return;
+            }
+            saveState();
+            renderLettersTab();
+            syncAdminDrawerInputs();
+            showToast('قفل زمانیِ ' + count + ' پاکت برداشته شد.');
             return;
           }
           if (e.target.closest('#export-json-btn')) {
@@ -7112,20 +7774,106 @@
           }
         });
 
-        // TAB 3: Envelopes, Mystery Letter & Icon-Only Letter Reactions
+        // TAB 3: Envelopes, Dual-Calendar Time-Lock, Photo Attachment & Reactions
+        function resetLetterPhotoComposer() {
+          pendingLetterImageDataUrl = null;
+          const inp = document.getElementById('letter-photo-input');
+          if (inp) inp.value = '';
+          const cap = document.getElementById('letter-photo-caption-input');
+          if (cap) cap.value = '';
+          const box = document.getElementById('letter-photo-preview-box');
+          if (box) box.classList.add('hidden');
+          const rmBtn = document.getElementById('letter-photo-remove-btn');
+          if (rmBtn) rmBtn.classList.add('hidden');
+          const img = document.getElementById('letter-photo-preview-img');
+          if (img) img.removeAttribute('src');
+        }
+
+        function setLetterCalendarMode(mode) {
+          letterCalMode = mode === 'gregorian' ? 'gregorian' : 'jalali';
+          document.querySelectorAll('[data-cal-mode]').forEach(function (btn) {
+            btn.classList.toggle('active', btn.dataset.calMode === letterCalMode);
+          });
+          document.getElementById('letter-timelock-jalali-panel').classList.toggle('hidden', letterCalMode !== 'jalali');
+          document.getElementById('letter-timelock-greg-panel').classList.toggle('hidden', letterCalMode !== 'gregorian');
+          updateLetterTimeLockPreview();
+        }
+
         document.getElementById('open-letter-compose-btn').addEventListener('click', function () {
           document.getElementById('compose-letter-form').reset();
           document.getElementById('letter-recipient-select').value = PEOPLE[currentPerson].other;
+          const toggle = document.getElementById('letter-timelock-toggle');
+          if (toggle) toggle.checked = false;
+          document.getElementById('letter-timelock-fields').classList.add('hidden');
+          const tomorrow = new Date(getTrustedNow() + 86400000);
+          tomorrow.setHours(0, 0, 0, 0);
+          setLetterCalendarMode('jalali');
+          setLetterTimeLockFromDate(tomorrow);
+          resetLetterPhotoComposer();
           document.getElementById('compose-letter-modal').classList.remove('hidden');
         });
+
+        document.getElementById('letter-timelock-toggle').addEventListener('change', function (e) {
+          document.getElementById('letter-timelock-fields').classList.toggle('hidden', !e.target.checked);
+          if (e.target.checked) updateLetterTimeLockPreview();
+        });
+
+        document.querySelectorAll('[data-cal-mode]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const currentD = getSelectedLetterUnlockDate();
+            setLetterCalendarMode(btn.dataset.calMode);
+            if (currentD) setLetterTimeLockFromDate(currentD);
+          });
+        });
+
+        ['tl-jy', 'tl-jm'].forEach(function (id) {
+          document.getElementById(id).addEventListener('change', function () {
+            const jy = Number(document.getElementById('tl-jy').value);
+            const jm = Number(document.getElementById('tl-jm').value);
+            const jd = Number(document.getElementById('tl-jd').value) || 1;
+            populateJalaliDayOptions(jy, jm, jd);
+            updateLetterTimeLockPreview();
+          });
+        });
+
+        ['tl-jd', 'tl-jh', 'tl-jmin'].forEach(function (id) {
+          document.getElementById(id).addEventListener('change', updateLetterTimeLockPreview);
+        });
+
+        document.getElementById('letter-unlock-at-input').addEventListener('input', updateLetterTimeLockPreview);
+        document.getElementById('letter-unlock-at-input').addEventListener('change', updateLetterTimeLockPreview);
+
+        document.getElementById('letter-photo-input').addEventListener('change', function (e) {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          compressImageFile(file, function (dataUrl) {
+            pendingLetterImageDataUrl = dataUrl;
+            document.getElementById('letter-photo-preview-img').src = dataUrl;
+            document.getElementById('letter-photo-preview-box').classList.remove('hidden');
+            document.getElementById('letter-photo-remove-btn').classList.remove('hidden');
+          }, { maxW: 800, quality: 0.7 });
+        });
+
+        document.getElementById('letter-photo-remove-btn').addEventListener('click', resetLetterPhotoComposer);
 
         document.getElementById('compose-letter-form').addEventListener('submit', function (e) {
           e.preventDefault();
           const title = document.getElementById('letter-title-input').value.trim();
           const recipient = document.getElementById('letter-recipient-select').value;
           const body = document.getElementById('letter-body-input').value.trim();
+          const tlEnabled = document.getElementById('letter-timelock-toggle').checked;
+          let unlockAtIso = null;
+          if (tlEnabled) {
+            const parsedDate = getSelectedLetterUnlockDate();
+            if (!parsedDate || isNaN(parsedDate.getTime())) {
+              showToast('تاریخ و ساعت قفل زمانی معتبر نیست.');
+              return;
+            }
+            unlockAtIso = parsedDate.toISOString();
+          }
           if (!title || !body) return;
-          state.letters.unshift({
+          const imgCaption = document.getElementById('letter-photo-caption-input').value.trim();
+          const newLetter = {
             id: uid('env'),
             title: title,
             from: currentPerson,
@@ -7133,12 +7881,18 @@
             body: body,
             createdAt: new Date().toISOString(),
             opened: false,
+            unlockAt: unlockAtIso,
+            image: pendingLetterImageDataUrl || null,
+            imageCaption: pendingLetterImageDataUrl ? imgCaption : '',
             reactions: { heart: [], star: [], fire: [] }
-          });
+          };
+          state.letters.unshift(newLetter);
           saveState();
           renderLettersTab();
+          if (currentPerson === 'artin') syncAdminDrawerInputs();
+          resetLetterPhotoComposer();
           document.getElementById('compose-letter-modal').classList.add('hidden');
-          showToast('پاکت مهر شد و رفت تو کشو.');
+          showToast(unlockAtIso ? 'پاکت با قفل زمانی مهر شد و رفت تو کشو.' : 'پاکت مهر شد و رفت تو کشو.');
         });
 
         document.getElementById('envelopes-grid').addEventListener('click', function (e) {
@@ -7158,6 +7912,10 @@
           if (!card) return;
           const env = state.letters.find(function (l) { return l.id === card.dataset.openLetter; });
           if (!env) return;
+          if (isLetterTimeLocked(env) && env.from !== currentPerson) {
+            showToast('این پاکت هنوز مهرومومِ زمانه؛ تا رسیدنِ موعدش نمی‌شه بازش کرد.', 3400);
+            return;
+          }
           if (!env.opened && env.from !== currentPerson && letterConfirmedId !== env.id) {
             const senderName = PEOPLE[env.from] ? PEOPLE[env.from].name : 'اون یکی';
             const eid = env.id;
@@ -7175,13 +7933,7 @@
             saveState();
             renderLettersTab();
           }
-          document.getElementById('read-letter-date').textContent = formatShortDate(env.createdAt) + (env.editedAt ? ' · ویرایش‌شده' : '');
-          document.getElementById('read-letter-title').textContent = env.title;
-          document.getElementById('read-letter-body').textContent = env.body;
-          document.getElementById('read-letter-signature').textContent = 'از طرف ' + (PEOPLE[env.from] ? PEOPLE[env.from].name : '—');
-          document.getElementById('read-letter-recipient').textContent = 'برای ' + (env.to === 'both' ? 'هر دو' : (PEOPLE[env.to] ? PEOPLE[env.to].name : '—'));
-          renderReadLetterReactions();
-          updateLetterActions(env);
+          renderReadLetterModalContent(env);
           document.getElementById('read-letter-modal').classList.remove('hidden');
         });
 
@@ -8654,8 +9406,9 @@
         const row = document.getElementById('letter-actions');
         if (!row) return;
         const mine = env.from === currentPerson;
-        const involved = mine || env.to === 'both' || env.to === currentPerson;
+        const locked = isLetterTimeLocked(env);
         row.innerHTML =
+          (mine && locked ? '<button type="button" class="btn btn-terracotta btn-sm" data-remove-timelock="' + escapeHTML(env.id) + '">حذف قفل زمانی</button>' : '') +
           (mine ? '<button type="button" class="btn btn-sm" data-edit-letter="' + escapeHTML(env.id) + '">ویرایش نامه</button>' : '') +
           (mine ? '<button type="button" class="btn btn-ghost btn-sm" data-del-letter="' + escapeHTML(env.id) + '">حذف نامه</button>' : '');
       }
@@ -8743,6 +9496,19 @@
             });
             return;
           }
+          b = e.target.closest('[data-remove-timelock]');
+          if (b) {
+            const id = b.dataset.removeTimelock;
+            const env = state.letters.find(function (l) { return l.id === id; });
+            if (!env || env.from !== currentPerson) return;
+            env.unlockAt = null;
+            saveState();
+            renderLettersTab();
+            renderReadLetterModalContent(env);
+            if (currentPerson === 'artin') syncAdminDrawerInputs();
+            showToast('قفل زمانی برداشته شد؛ نامه الان برای هر دو بازه.');
+            return;
+          }
           b = e.target.closest('[data-del-letter]');
           if (b) {
             const id = b.dataset.delLetter;
@@ -8768,6 +9534,8 @@
         initArchive02Suite();
         initCareSuite();
         initEditSuite();
+        if (timeLockTickerId) clearInterval(timeLockTickerId);
+        timeLockTickerId = setInterval(tickTimeLockedEnvelopes, 1000);
 
         if (currentPerson) {
           enterApp();
